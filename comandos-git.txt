@@ -1,3 +1,4 @@
 git status - mostra o estado do repositorio
 git add - adiciona ficheiros a area de preparacao
 git commit - regista as alteracoes no historico
+git push - envia os commits para o GitHub
