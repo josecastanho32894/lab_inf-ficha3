@@ -1,0 +1,3 @@
+git log - mostra o historico de commits 
+git diff - mostra as alterações ainda não preparadas 
+git branches - lista os ramos do repositório 
