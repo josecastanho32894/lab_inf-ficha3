@@ -1,0 +1,4 @@
+Comandos da linha de comandos
+ls - lista os ficheiros de uma pasta
+cd - muda de pasta
+mkdir - apaga uma pasta
