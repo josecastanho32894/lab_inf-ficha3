@@ -1,0 +1,3 @@
+sudo apt update - atualiza a lista de pacotes
+sudo apt install git - instala o Git
+ip a - mostra os enderecos de rede
